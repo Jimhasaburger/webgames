@@ -1,0 +1,8 @@
+a[href^="http"]:not([href*="g.jimhasaburger.com"]):not(.no-icon)::after {
+    content: " \2197"; /* ↗ */
+    display: inline-block;
+    margin-left: 0.2em;
+    font-size: 0.85em;
+    text-decoration: none;
+  }
+  
