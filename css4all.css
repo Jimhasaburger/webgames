@@ -5,4 +5,27 @@ a[href^="http"]:not([href*="g.jimhasaburger.com"]):not(.no-icon)::after {
     font-size: 0.85em;
     text-decoration: none;
   }
-  
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #202020;
+    color: white;
+  }
+
+  a {
+    color: #7cc4ff;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.2em;
+    text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
+  }
+
+  a:visited {
+    color: #c4a7ff;
+  }
+
+  a:hover,
+  a:focus-visible {
+    color: #b8e0ff;
+    text-decoration-color: currentColor;
+  }
+}
